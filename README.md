@@ -1,5 +1,27 @@
 # 科学計算電卓
 
+## 個別課題2：天気予報アプリ
+
+`weather.py` は気象庁のAPIから地域一覧と天気予報を取得するFletアプリです。
+地方の一覧を開いて、都道府県などの地域を選択すると、各区域の予報を表示します。
+「更新」で再取得できます。通信に失敗した場合は画面にメッセージを表示します。
+表示する日数は気象庁が配信している予報によって異なります。
+
+```bash
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python weather.py
+```
+
+課題1の電卓は引き続き `calculator.py` で起動できます。
+アイコンと天気コードの対応表は12月9日に授業Slackで配付されたものを使いました。
+地域・日付ごとに予報をまとめ、同じ日の短期予報がある場合はそちらを表示します。
+
+データ出典：気象庁
+- https://www.jma.go.jp/bosai/common/const/area.json
+- https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json
+
+作業：`task2-weather` ブランチに追加し、Pull Requestで確認します。
+
 データサイエンスプログラミングⅡ 個別課題1
 
 Flet公式の電卓サンプルを参考に、科学計算の機能を追加した。
